@@ -153,7 +153,9 @@
 <a href="https://www.python.org/" title="Python"><img src="assets/python.png" width="56" height="56" alt="Python"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="assets/html.png" width="56" height="56" alt="HTML5"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="assets/css.png" width="56" height="56" alt="CSS3"/></a>
+</p>
 
+<p align="center">
 <a href="https://www.mysql.com/" title="MySQL"><img src="assets/mysql.png" width="56" height="56" alt="MySQL"/></a>
 <a href="https://flutter.dev/" title="Flutter"><img src="assets/flutter.png" width="56" height="56" alt="Flutter"/></a>
 <a href="https://developer.android.com/studio" title="Android Studio"><img src="assets/android-studio.png" width="56" height="56" alt="Android Studio"/></a>
